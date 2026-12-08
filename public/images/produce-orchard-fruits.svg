@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bgOrchard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6EFE2"/>
+      <stop offset="100%" stop-color="#E5DAC3"/>
+    </linearGradient>
+    <radialGradient id="mango" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFD452"/>
+      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </radialGradient>
+    <radialGradient id="grape" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#7E3AF2"/>
+      <stop offset="65%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#2E1065"/>
+    </radialGradient>
+    <linearGradient id="redBanana" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C2410C"/>
+      <stop offset="55%" stop-color="#9A3412"/>
+      <stop offset="100%" stop-color="#5B1B0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bgOrchard)"/>
+  <ellipse cx="400" cy="495" rx="280" ry="38" fill="#A6977B" opacity="0.32"/>
+
+  <!-- Banana Leaf Base -->
+  <path d="M120 420 Q400 320 680 410 Q500 500 120 420 Z" fill="#2D6A3E"/>
+  <path d="M135 418 Q400 365 660 410" stroke="#52A366" stroke-width="4" fill="none"/>
+
+  <!-- Red Bananas (Chevvazhai) -->
+  <path d="M445 190 C540 165, 635 235, 645 340 C600 325, 520 265, 445 190 Z" fill="url(#redBanana)"/>
+  <path d="M425 220 C515 200, 605 270, 610 365 C565 350, 490 290, 425 220 Z" fill="#B43E18"/>
+  <path d="M405 250 C490 235, 570 300, 575 385 C530 370, 465 315, 405 250 Z" fill="url(#redBanana)"/>
+
+  <!-- Golden Mangoes -->
+  <path d="M210 245 C265 185, 385 205, 395 295 C405 385, 295 415, 225 365 C175 328, 175 280, 210 245 Z" fill="url(#mango)"/>
+  <path d="M315 285 C365 230, 465 245, 475 325 C485 405, 385 430, 325 385 C285 355, 285 315, 315 285 Z" fill="url(#mango)"/>
+  <path d="M265 205 C285 165, 325 165, 330 205" stroke="#2D6A3E" stroke-width="6" fill="none" stroke-linecap="round"/>
+
+  <!-- Cumbum Purple Grapes Cluster -->
+  <g>
+    <circle cx="485" cy="340" r="24" fill="url(#grape)"/>
+    <circle cx="525" cy="345" r="24" fill="url(#grape)"/>
+    <circle cx="565" cy="355" r="22" fill="url(#grape)"/>
+    <circle cx="505" cy="378" r="24" fill="url(#grape)"/>
+    <circle cx="545" cy="382" r="24" fill="url(#grape)"/>
+    <circle cx="585" cy="390" r="21" fill="url(#grape)"/>
+    <circle cx="525" cy="415" r="23" fill="url(#grape)"/>
+    <circle cx="562" cy="420" r="21" fill="url(#grape)"/>
+    <circle cx="542" cy="448" r="19" fill="url(#grape)"/>
+  </g>
+
+  <!-- Woven Palm Basket Rim -->
+  <path d="M180 390 Q400 475 620 390 L575 488 Q400 532 225 488 Z" fill="#C49456" stroke="#8C6231" stroke-width="3"/>
+  <path d="M200 425 Q400 495 600 425" stroke="#8C6231" stroke-width="3" fill="none"/>
+  <path d="M215 458 Q400 515 585 458" stroke="#8C6231" stroke-width="3" fill="none"/>
+</svg>

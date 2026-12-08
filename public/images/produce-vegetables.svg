@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EDE6D6"/>
+      <stop offset="100%" stop-color="#DCD2BD"/>
+    </linearGradient>
+    <linearGradient id="crate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A67449"/>
+      <stop offset="100%" stop-color="#7B5230"/>
+    </linearGradient>
+    <radialGradient id="tomato" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF6B4A"/>
+      <stop offset="65%" stop-color="#D9381E"/>
+      <stop offset="100%" stop-color="#8F1D0E"/>
+    </radialGradient>
+    <radialGradient id="eggplant" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#7E4A9E"/>
+      <stop offset="65%" stop-color="#4B2366"/>
+      <stop offset="100%" stop-color="#29103B"/>
+    </radialGradient>
+    <radialGradient id="onion" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#D86C9A"/>
+      <stop offset="70%" stop-color="#8E2955"/>
+      <stop offset="100%" stop-color="#571532"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="495" rx="285" ry="42" fill="#9E937B" opacity="0.35"/>
+
+  <!-- Leafy greens behind crate -->
+  <g fill="#2C6E42">
+    <path d="M210 245 C170 155, 250 110, 290 190 C310 130, 380 140, 360 230 Z"/>
+    <path d="M440 235 C430 135, 515 115, 535 200 C575 135, 645 170, 595 250 Z"/>
+  </g>
+  <g fill="#3E8E57">
+    <path d="M245 255 C215 175, 285 135, 315 210 C340 160, 395 175, 375 245 Z"/>
+    <path d="M475 245 C475 160, 545 145, 560 215 C595 165, 640 195, 595 260 Z"/>
+  </g>
+
+  <!-- Wooden Crate Back -->
+  <rect x="165" y="230" width="470" height="230" rx="14" fill="#634022"/>
+
+  <!-- Carrots -->
+  <g transform="rotate(-14 390 250)">
+    <path d="M270 250 L430 225 L435 265 L270 262 Z" fill="#E86F24"/>
+    <path d="M280 278 L445 258 L448 292 L280 288 Z" fill="#F28533"/>
+  </g>
+
+  <!-- Eggplant -->
+  <ellipse cx="520" cy="270" rx="58" ry="82" transform="rotate(24 520 270)" fill="url(#eggplant)"/>
+  <path d="M535 190 C542 175, 558 178, 554 195 C565 198, 562 212, 546 212 C536 222, 522 214, 525 200 Z" fill="#3B7A43"/>
+
+  <!-- Heirloom Tomatoes -->
+  <circle cx="275" cy="285" r="64" fill="url(#tomato)"/>
+  <path d="M272 225 L260 212 M272 225 L288 214 M272 225 L270 205 M272 225 L254 228 M272 225 L292 229" stroke="#2D6A36" stroke-width="6" stroke-linecap="round"/>
+
+  <circle cx="385" cy="295" r="58" fill="url(#tomato)"/>
+  <path d="M385 240 L372 228 M385 240 L400 229 M385 240 L385 222" stroke="#2D6A36" stroke-width="5.5" stroke-linecap="round"/>
+
+  <!-- Red Onions -->
+  <ellipse cx="465" cy="315" rx="46" ry="42" fill="url(#onion)"/>
+  <ellipse cx="225" cy="325" rx="40" ry="36" fill="url(#onion)"/>
+
+  <!-- Wooden Crate Front Slats -->
+  <rect x="150" y="305" width="500" height="44" rx="6" fill="url(#crate)" stroke="#5A391E" stroke-width="2"/>
+  <rect x="150" y="362" width="500" height="44" rx="6" fill="url(#crate)" stroke="#5A391E" stroke-width="2"/>
+  <rect x="150" y="419" width="500" height="44" rx="6" fill="url(#crate)" stroke="#5A391E" stroke-width="2"/>
+
+  <!-- Side Posts -->
+  <rect x="156" y="226" width="26" height="242" rx="5" fill="#8C5E38" stroke="#5A391E" stroke-width="2"/>
+  <rect x="618" y="226" width="26" height="242" rx="5" fill="#8C5E38" stroke="#5A391E" stroke-width="2"/>
+
+  <!-- Subtle Stamp -->
+  <text x="400" y="391" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="bold" fill="#462A13" opacity="0.72" letter-spacing="4">AGRIDIRECT • DAWN HARVEST</text>
+</svg>
